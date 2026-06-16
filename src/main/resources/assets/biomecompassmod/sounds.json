@@ -1,0 +1,17 @@
+{
+  "range_up": {
+    "sounds": [{ "name": "biomecompassmod:range_up", "type": "file" }]
+  },
+  "range_down": {
+    "sounds": [{ "name": "biomecompassmod:range_down", "type": "file" }]
+  },
+  "tracking_lost": {
+    "sounds": [{ "name": "biomecompassmod:tracking_lost", "type": "file" }]
+  },
+  "tracking_found": {
+    "sounds": [{ "name": "biomecompassmod:tracking_found", "type": "file" }]
+  },
+  "lock_and_unlock": {
+    "sounds": [{ "name": "biomecompassmod:lock_and_unlock", "type": "file" }]
+  }
+}

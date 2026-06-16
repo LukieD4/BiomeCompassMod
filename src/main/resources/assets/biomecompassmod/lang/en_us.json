@@ -1,0 +1,5 @@
+// src/main/resources/assets/biomecompassmod/lang/en_us.json
+{
+  "item.biomecompassmod.biome_compass": "Biome Compass",
+  "screen.biomecompassmod.biome_compass": "Biome Compass"
+}

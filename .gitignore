@@ -19,3 +19,12 @@ gradle-app.setting
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+
+src/main/resources/assets/biomecompassmod/sounds/src_originals/
+src/main/resources/assets/biomecompassmod/sounds/originals/
+src/main/resources/assets/biomecompassmod/textures/item/originals/
+run/
+src/main/java/com/Project Information.txt
+files.txt
+GAFC 1.0.0.exe

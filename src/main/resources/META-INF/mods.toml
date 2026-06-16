@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="biomecompassmod"
+version="1.0.0"
+authors="@LukieD4 on GitHub"
+displayName="Biome Compass Mod"
+displayURL="https://github.com/LukieD4/BiomeCompassMod"
+logoFile="logo.png"
+
+description='''Find biomes at your own fingertips, might take awhile to get it in tune.'''
+
+[[dependencies.biomecompassmod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.biomecompassmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+

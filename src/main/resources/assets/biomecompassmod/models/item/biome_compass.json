@@ -1,0 +1,40 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "biomecompassmod:item/biome_compass_00"
+  },
+  "overrides": [
+    { "predicate": { "biomecompassmod:angle": 0.0 },        "model": "biomecompassmod:item/biome_compass_00" },
+    { "predicate": { "biomecompassmod:angle": 0.03125 },    "model": "biomecompassmod:item/biome_compass_01" },
+    { "predicate": { "biomecompassmod:angle": 0.0625 },     "model": "biomecompassmod:item/biome_compass_02" },
+    { "predicate": { "biomecompassmod:angle": 0.09375 },    "model": "biomecompassmod:item/biome_compass_03" },
+    { "predicate": { "biomecompassmod:angle": 0.125 },      "model": "biomecompassmod:item/biome_compass_04" },
+    { "predicate": { "biomecompassmod:angle": 0.15625 },    "model": "biomecompassmod:item/biome_compass_05" },
+    { "predicate": { "biomecompassmod:angle": 0.1875 },     "model": "biomecompassmod:item/biome_compass_06" },
+    { "predicate": { "biomecompassmod:angle": 0.21875 },    "model": "biomecompassmod:item/biome_compass_07" },
+    { "predicate": { "biomecompassmod:angle": 0.25 },       "model": "biomecompassmod:item/biome_compass_08" },
+    { "predicate": { "biomecompassmod:angle": 0.28125 },    "model": "biomecompassmod:item/biome_compass_09" },
+    { "predicate": { "biomecompassmod:angle": 0.3125 },     "model": "biomecompassmod:item/biome_compass_10" },
+    { "predicate": { "biomecompassmod:angle": 0.34375 },    "model": "biomecompassmod:item/biome_compass_11" },
+    { "predicate": { "biomecompassmod:angle": 0.375 },      "model": "biomecompassmod:item/biome_compass_12" },
+    { "predicate": { "biomecompassmod:angle": 0.40625 },    "model": "biomecompassmod:item/biome_compass_13" },
+    { "predicate": { "biomecompassmod:angle": 0.4375 },     "model": "biomecompassmod:item/biome_compass_14" },
+    { "predicate": { "biomecompassmod:angle": 0.46875 },    "model": "biomecompassmod:item/biome_compass_15" },
+    { "predicate": { "biomecompassmod:angle": 0.5 },        "model": "biomecompassmod:item/biome_compass_16" },
+    { "predicate": { "biomecompassmod:angle": 0.53125 },    "model": "biomecompassmod:item/biome_compass_17" },
+    { "predicate": { "biomecompassmod:angle": 0.5625 },     "model": "biomecompassmod:item/biome_compass_18" },
+    { "predicate": { "biomecompassmod:angle": 0.59375 },    "model": "biomecompassmod:item/biome_compass_19" },
+    { "predicate": { "biomecompassmod:angle": 0.625 },      "model": "biomecompassmod:item/biome_compass_20" },
+    { "predicate": { "biomecompassmod:angle": 0.65625 },    "model": "biomecompassmod:item/biome_compass_21" },
+    { "predicate": { "biomecompassmod:angle": 0.6875 },     "model": "biomecompassmod:item/biome_compass_22" },
+    { "predicate": { "biomecompassmod:angle": 0.71875 },    "model": "biomecompassmod:item/biome_compass_23" },
+    { "predicate": { "biomecompassmod:angle": 0.75 },       "model": "biomecompassmod:item/biome_compass_24" },
+    { "predicate": { "biomecompassmod:angle": 0.78125 },    "model": "biomecompassmod:item/biome_compass_25" },
+    { "predicate": { "biomecompassmod:angle": 0.8125 },     "model": "biomecompassmod:item/biome_compass_26" },
+    { "predicate": { "biomecompassmod:angle": 0.84375 },    "model": "biomecompassmod:item/biome_compass_27" },
+    { "predicate": { "biomecompassmod:angle": 0.875 },      "model": "biomecompassmod:item/biome_compass_28" },
+    { "predicate": { "biomecompassmod:angle": 0.90625 },    "model": "biomecompassmod:item/biome_compass_29" },
+    { "predicate": { "biomecompassmod:angle": 0.9375 },     "model": "biomecompassmod:item/biome_compass_30" },
+    { "predicate": { "biomecompassmod:angle": 0.96875 },    "model": "biomecompassmod:item/biome_compass_31" }
+  ]
+}
